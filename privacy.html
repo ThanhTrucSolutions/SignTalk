@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chính sách quyền riêng tư SignTalk</title>
+  <meta name="description" content="Chính sách quyền riêng tư cho ứng dụng SignTalk của Thanh Truc Solutions.">
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #173b3f;
+      --muted: #5f7376;
+      --line: #d8e7e5;
+      --surface: #ffffff;
+      --wash: #f4fbf9;
+      --teal: #07837f;
+      --teal-dark: #046763;
+      --amber: #f4b63f;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f6fffd 0%, #ffffff 42%);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--teal-dark);
+      font-weight: 700;
+      text-decoration-thickness: 0.08em;
+      text-underline-offset: 0.18em;
+    }
+
+    .page {
+      width: min(980px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 64px;
+    }
+
+    header {
+      padding: 28px 0 24px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 22px;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .mark {
+      display: inline-grid;
+      width: 42px;
+      height: 42px;
+      place-items: center;
+      border-radius: 12px;
+      background: var(--teal);
+      color: #ffffff;
+      font-weight: 900;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      color: var(--teal-dark);
+      font-size: clamp(32px, 4.4vw, 54px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+
+    .lede {
+      max-width: 780px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.82);
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    nav {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin: 28px 0;
+    }
+
+    nav a {
+      display: block;
+      min-height: 48px;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      box-shadow: 0 10px 24px rgba(7, 131, 127, 0.06);
+    }
+
+    section {
+      padding: 28px 0;
+      border-top: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      color: var(--teal-dark);
+      font-size: 25px;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 19px;
+      line-height: 1.3;
+      letter-spacing: 0;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin: 8px 0;
+    }
+
+    .notice {
+      margin: 24px 0 0;
+      padding: 18px;
+      border: 1px solid #f5d381;
+      border-radius: 8px;
+      background: #fff9e9;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      background: var(--surface);
+      box-shadow: 0 14px 30px rgba(7, 131, 127, 0.07);
+    }
+
+    .card h3 {
+      margin-top: 0;
+    }
+
+    .english {
+      background: var(--wash);
+      margin-top: 28px;
+      padding: 24px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+
+    footer {
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .page {
+        width: min(100% - 24px, 980px);
+        padding-bottom: 44px;
+      }
+
+      header {
+        padding-top: 18px;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+
+      .lede {
+        font-size: 16px;
+      }
+
+      nav {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <div class="brand">
+        <span class="mark">ST</span>
+        <span>SignTalk by Thanh Truc Solutions</span>
+      </div>
+      <h1>Chính sách quyền riêng tư</h1>
+      <p class="lede">SignTalk giúp nhận diện cử chỉ, hỗ trợ hội thoại và chuyển nội dung thành giọng nói. Chính sách này giải thích dữ liệu nào được xử lý, khi nào dữ liệu rời khỏi thiết bị, và cách bạn kiểm soát dữ liệu của mình.</p>
+      <div class="meta" aria-label="Thông tin chính sách">
+        <span class="pill">Có hiệu lực: 07/06/2026</span>
+        <span class="pill">Ứng dụng Android và iOS</span>
+        <span class="pill">Không bán dữ liệu cá nhân</span>
+      </div>
+      <div class="notice">
+        <strong>Tóm tắt nhanh:</strong> camera được dùng để nhận diện cử chỉ khi bạn mở tính năng dịch; SignTalk mặc định ưu tiên xử lý cục bộ. Dữ liệu chỉ gửi lên backend, dịch vụ TTS hoặc hệ thống huấn luyện khi cần vận hành tính năng bạn chọn, kiểm tra mua hàng, đồng bộ tài khoản, hoặc khi bạn chủ động đồng ý góp dữ liệu.
+      </div>
+    </header>
+
+    <nav aria-label="Mục lục">
+      <a href="#scope">Phạm vi</a>
+      <a href="#data">Dữ liệu xử lý</a>
+      <a href="#camera-ai">Camera và AI</a>
+      <a href="#tts">TTS OmniVoice</a>
+      <a href="#billing">Mua hàng</a>
+      <a href="#rights">Quyền của bạn</a>
+      <a href="#contact">Liên hệ</a>
+      <a href="#english">English summary</a>
+    </nav>
+
+    <section id="scope">
+      <h2>1. Phạm vi áp dụng</h2>
+      <p>Chính sách này áp dụng cho ứng dụng SignTalk trên Android, iOS, các API/backend SignTalk và các trang hỗ trợ chính thức do Thanh Truc Solutions vận hành. Khi bạn dùng SignTalk, bạn đồng ý để chúng tôi xử lý dữ liệu theo chính sách này.</p>
+      <p>Nếu một tính năng đang ở chế độ thử nghiệm, SignTalk có thể giới hạn dữ liệu được gửi lên server hoặc chỉ cho phép chạy cục bộ cho đến khi đủ điều kiện phát hành.</p>
+    </section>
+
+    <section id="data">
+      <h2>2. Dữ liệu SignTalk có thể xử lý</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Tài khoản và xác thực</h3>
+          <p>Email, tên hiển thị, trạng thái xác minh email, session theo thiết bị, token đăng nhập, mã xác minh email và mã đặt lại mật khẩu. Mật khẩu và token nhạy cảm được lưu dưới dạng hash hoặc dạng bảo vệ tương đương.</p>
+        </article>
+        <article class="card">
+          <h3>Dữ liệu sử dụng ứng dụng</h3>
+          <p>Cài đặt hồ sơ, tùy chọn quyền riêng tư, lịch sử hội thoại nếu bạn bật lưu, dữ liệu export/delete/search, lỗi kỹ thuật, trạng thái model AI và log chẩn đoán cần thiết để sửa lỗi.</p>
+        </article>
+        <article class="card">
+          <h3>Camera, âm thanh và văn bản</h3>
+          <p>Khung hình camera khi bạn mở dịch cử chỉ, văn bản hội thoại, phụ đề, nội dung bạn yêu cầu đọc thành tiếng, và dữ liệu âm thanh/micro nếu bạn bật tính năng cần micro hoặc speech recognition.</p>
+        </article>
+        <article class="card">
+          <h3>Thanh toán và gói dịch vụ</h3>
+          <p>Gói bạn chọn, trạng thái quyền lợi, mã giao dịch, purchase token/receipt cần xác minh với Google Play hoặc App Store. SignTalk không lưu số thẻ ngân hàng của bạn.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="camera-ai">
+      <h2>3. Camera, nhận diện cử chỉ và huấn luyện AI</h2>
+      <p>SignTalk chỉ dùng camera khi bạn mở tính năng cần camera, ví dụ dịch cử chỉ qua camera hoặc luyện cử chỉ. Khi có thể, app xử lý bằng model cục bộ trên thiết bị để giảm dữ liệu rời khỏi máy.</p>
+      <ul>
+        <li><strong>Nhận diện cục bộ:</strong> hình ảnh/khung hình được xử lý trên thiết bị và không tự động tải lên server chỉ vì bạn mở camera.</li>
+        <li><strong>Xử lý backend:</strong> một số tính năng có thể gửi yêu cầu tới backend SignTalk khi cần đồng bộ, kiểm tra model, lưu kết quả hội thoại, hoặc chạy tính năng AI chưa thể xử lý cục bộ.</li>
+        <li><strong>Góp dữ liệu huấn luyện:</strong> video, ảnh, nhãn cử chỉ, sửa lỗi dự đoán hoặc dữ liệu từ Roboflow/Google Cloud chỉ được dùng cho huấn luyện khi có nguồn hợp lệ và/hoặc khi bạn chủ động đồng ý. Bạn có thể yêu cầu rút lại hoặc xóa dữ liệu góp nếu dữ liệu đó gắn với tài khoản của bạn.</li>
+        <li><strong>YouTube và dữ liệu mẫu:</strong> dữ liệu công khai chỉ được dùng để kiểm thử/đánh giá khi tuân thủ điều khoản nền tảng, giấy phép và yêu cầu quyền riêng tư.</li>
+      </ul>
+    </section>
+
+    <section id="tts">
+      <h2>4. Text-to-speech và OmniVoice</h2>
+      <p>SignTalk dùng TTS để chuyển văn bản thành giọng nói khi bạn bấm nghe hoặc bật tính năng đọc. TTS có thể chạy qua backend SignTalk, OmniVoice hoặc nhà cung cấp TTS được cấu hình.</p>
+      <ul>
+        <li>Nội dung văn bản gửi đi chỉ nhằm tạo giọng nói hoặc vận hành tính năng bạn chọn.</li>
+        <li>Chế độ riêng tư cục bộ chỉ cho phép TTS qua provider cục bộ/riêng tư; nếu không có provider phù hợp, tính năng phải báo lỗi thay vì âm thầm gửi dữ liệu ra ngoài.</li>
+        <li>File âm thanh tạo ra có thể được phân phối qua URL ký tạm thời và hết hạn, không phải link public vĩnh viễn.</li>
+      </ul>
+    </section>
+
+    <section id="billing">
+      <h2>5. Mua hàng, subscription và kiểm tra quyền lợi</h2>
+      <p>Khi bạn mua gói trong app, giao dịch được xử lý bởi Google Play Billing hoặc Apple App Store. SignTalk nhận thông tin cần thiết để xác minh giao dịch, cập nhật quyền lợi và xử lý hoàn tiền/hủy gia hạn theo chính sách của nền tảng.</p>
+      <p>Chúng tôi không nhận hoặc lưu thông tin thẻ thanh toán đầy đủ. Các webhook/thông báo từ Google Play hoặc App Store được xác thực trước khi backend cập nhật trạng thái gói.</p>
+    </section>
+
+    <section id="sharing">
+      <h2>6. Chia sẻ dữ liệu với bên thứ ba</h2>
+      <p>SignTalk không bán dữ liệu cá nhân. Chúng tôi chỉ chia sẻ dữ liệu với nhà cung cấp cần thiết để vận hành app hoặc khi pháp luật yêu cầu.</p>
+      <ul>
+        <li><strong>Google Cloud / Vertex AI / Cloud Storage:</strong> hạ tầng backend, lưu trữ artifact AI hoặc huấn luyện dữ liệu đã có quyền sử dụng.</li>
+        <li><strong>Roboflow:</strong> quản lý dataset hoặc dữ liệu huấn luyện theo cấu hình dự án.</li>
+        <li><strong>OmniVoice hoặc provider TTS:</strong> tạo giọng nói từ văn bản bạn yêu cầu đọc.</li>
+        <li><strong>Google Play và Apple App Store:</strong> xử lý thanh toán, receipt và trạng thái subscription.</li>
+        <li><strong>Nhà cung cấp email:</strong> gửi mã xác minh email, đặt lại mật khẩu và thông báo cần thiết.</li>
+      </ul>
+    </section>
+
+    <section id="retention">
+      <h2>7. Lưu trữ và bảo mật</h2>
+      <p>SignTalk lưu dữ liệu trong thời gian cần thiết để cung cấp dịch vụ, đáp ứng nghĩa vụ pháp lý, bảo vệ hệ thống và cải thiện chất lượng app. Dữ liệu hội thoại hoặc feedback có thể được xóa sớm hơn nếu bạn xóa trong app hoặc gửi yêu cầu hỗ trợ.</p>
+      <ul>
+        <li>Dữ liệu truyền qua mạng được bảo vệ bằng HTTPS/TLS khi triển khai production.</li>
+        <li>Backend áp dụng phân quyền theo tài khoản/session; người dùng khác không được đọc job, kết quả hoặc transcript của bạn.</li>
+        <li>Token xác minh, reset mật khẩu, purchase token và dữ liệu nhạy cảm được bảo vệ bằng hash, ký số, expiry hoặc cơ chế kiểm soát tương đương.</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>8. Quyền lựa chọn và quyền của bạn</h2>
+      <p>Tùy nơi bạn sống, bạn có thể có quyền truy cập, sửa, xuất, xóa, hạn chế xử lý hoặc phản đối việc xử lý dữ liệu cá nhân. Ngay trong app, SignTalk hướng tới hỗ trợ đăng xuất, xóa lịch sử cục bộ, tắt lưu hội thoại và kiểm soát chế độ riêng tư.</p>
+      <ul>
+        <li>Bạn có thể không bật camera/micro; khi đó các tính năng phụ thuộc quyền đó sẽ không hoạt động.</li>
+        <li>Bạn có thể rút lại đồng ý góp dữ liệu huấn luyện bằng cách liên hệ chúng tôi.</li>
+        <li>Bạn có thể yêu cầu xóa tài khoản hoặc dữ liệu gắn với tài khoản, trừ phần chúng tôi cần giữ để chống gian lận, bảo mật, tuân thủ pháp luật hoặc xử lý giao dịch.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>9. Trẻ em</h2>
+      <p>SignTalk không được thiết kế để cố ý thu thập dữ liệu cá nhân của trẻ em dưới 13 tuổi hoặc dưới độ tuổi cần sự đồng ý của phụ huynh theo luật địa phương. Nếu bạn là phụ huynh/người giám hộ và tin rằng trẻ đã cung cấp dữ liệu cá nhân cho SignTalk, vui lòng liên hệ để chúng tôi xử lý.</p>
+    </section>
+
+    <section id="changes">
+      <h2>10. Thay đổi chính sách</h2>
+      <p>Chúng tôi có thể cập nhật chính sách này khi SignTalk thay đổi tính năng, nhà cung cấp hoặc yêu cầu pháp lý. Phiên bản mới sẽ được đăng trên trang này cùng ngày hiệu lực mới. Nếu thay đổi quan trọng, chúng tôi sẽ cố gắng thông báo trong app hoặc qua kênh phù hợp.</p>
+    </section>
+
+    <section id="contact">
+      <h2>11. Liên hệ</h2>
+      <p>Đơn vị vận hành: <strong>Thanh Truc Solutions</strong>.</p>
+      <p>Email hỗ trợ và quyền riêng tư: <a href="mailto:support@saveapp.cc">support@saveapp.cc</a>.</p>
+      <p>GitHub: <a href="https://github.com/ThanhTrucSolutions/SignTalk">https://github.com/ThanhTrucSolutions/SignTalk</a>.</p>
+    </section>
+
+    <section id="english" class="english" lang="en">
+      <h2>English summary</h2>
+      <p>This Privacy Policy applies to the SignTalk Android and iOS apps, backend APIs, and official support pages operated by Thanh Truc Solutions. SignTalk helps users translate signs, support conversations, and generate speech from text.</p>
+      <p>We do not sell personal data. Camera input is used only when you open camera-based features. SignTalk prefers on-device processing where available. Data may be sent to SignTalk backend services, OmniVoice or another configured TTS provider, Google Cloud/Vertex AI, Roboflow, Google Play, Apple App Store, or an email provider only when needed to provide the feature you request, verify purchases, operate accounts, maintain security, or process training data with a valid source and consent where required.</p>
+      <p>You may request access, correction, deletion, export, or withdrawal of training-data consent by contacting <a href="mailto:support@saveapp.cc">support@saveapp.cc</a>. Some records may be retained where required for security, fraud prevention, legal compliance, or transaction handling.</p>
+      <p>Effective date: June 7, 2026.</p>
+    </section>
+
+    <footer>
+      <p>© 2026 Thanh Truc Solutions. SignTalk Privacy Policy.</p>
+    </footer>
+  </main>
+</body>
+</html>
